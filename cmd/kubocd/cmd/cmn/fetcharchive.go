@@ -233,7 +233,7 @@ func isChartItem(fileName string, extraFilePrefixes []string) bool {
 	if _, ok := validChartItems[fileName]; ok {
 		return true
 	}
-	if strings.HasPrefix(fileName, "/charts") || strings.HasPrefix(fileName, "/crds") || strings.HasPrefix(fileName, "/templates") {
+	if strings.HasPrefix(fileName, "/charts") || strings.HasPrefix(fileName, "/crds") || strings.HasPrefix(fileName, "/templates") || strings.HasPrefix(fileName, "/scripts") {
 		return true
 	}
 	for _, prefix := range extraFilePrefixes {
